@@ -44,3 +44,4 @@ Shipped files: `gumroad.py` (full client) · `api-reference.md` (field-level) ·
 Most Gumroad content is 2019 blog posts describing a dashboard that no longer matches the product: the fees changed, Discover eligibility changed, tax handling moved to merchant-of-record in 2025, and the v2 API (81 endpoints, OAuth2 app tokens) quietly became the only sane way to run the business as an automation. This book is written **against the API itself**, chapter by chapter, so the workflow is: read the chapter → run the code → watch it hit the live endpoint → it works.
 
 **$29** · instant delivery · includes all toolkit files
+test Fri Nov 13 01:13:51 WIB 2026
